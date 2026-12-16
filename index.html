@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-locale="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GaoLab-BioAI | 高健课题组 (Jian Gao, Ph.D.) — 计算病理、空间多组学与肿瘤微环境 | 重庆医科大学附属第一医院</title>
+  <meta name="description" content="GaoLab-BioAI（高健课题组，Jian Gao，重庆医科大学附属第一医院免疫衰老与再生中心副研究员）专注于肿瘤微环境空间生态解析、计算病理深度学习与临床多组学精准分型，代表工作发表于 STTT、Cancer Cell、Nature Communications、Nucleic Acids Research、Cancer Research 等。" />
+  <meta name="keywords" content="高健, Jian Gao, GaoLab-BioAI, 重庆医科大学附属第一医院, 免疫衰老与再生中心, 计算病理, 空间多组学, 肿瘤微环境, CellNura, ColonyMAP, MACC" />
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jian Gao",
+    "alternateName": "高健",
+    "jobTitle": "Associate Investigator / Lead of Computational Biology & AI Pathology",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Center for Immune Ageing and Rejuvenation, The First Affiliated Hospital of Chongqing Medical University"
+    },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Tongji University" },
+      { "@type": "Organization", "name": "Fudan University Shanghai Cancer Center" },
+      { "@type": "Organization", "name": "International Human Phenome Institutes (Shanghai)" }
+    ],
+    "url": "https://gaolab-bioai.github.io",
+    "email": "mailto:jian_gao@hospital.cqmu.edu.cn",
+    "sameAs": [
+      "https://github.com/GaoLab-BioAI",
+      "https://orcid.org/0000-0002-0446-7471",
+      "https://scholar.google.com/citations?user=KFjg3jIAAAAJ&hl=en"
+    ],
+    "knowsAbout": [
+      "Computational Pathology",
+      "Spatial Multi-omics",
+      "Tumor Microenvironment",
+      "Systems Biology",
+      "Bioinformatics"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.3" ry="9.4"/><path d="M3 9h18M3 15h18"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .75a11.5 11.5 0 0 0-3.63 22.41c.58.1.79-.25.79-.55v-2.15c-3.21.7-3.88-1.34-3.88-1.34-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.11-.74.41-1.25.74-1.54-2.56-.29-5.25-1.28-5.25-5.71 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.76.11 3.05a4.45 4.45 0 0 1 1.19 3.09c0 4.44-2.7 5.41-5.27 5.7.41.36.78 1.07.78 2.16v3.15c0 .3.21.66.8.55A11.5 11.5 0 0 0 12 .75Z"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 10a8.3 8.3 0 1 1 .9 7M4 4v6h6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.6"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 1.5 9 5v11l-9 5-9-5v-11zM3 6.5l9 5.2L21 6.5M12 11.7v10.6"/></symbol>
+    <symbol id="i-orbit" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10.5" ry="4.5" transform="rotate(-25 12 12)"/><path d="m6 9 .8-5M6 9l5-1M18 15l-.8 5M18 15l-5 1"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 13 5 5 11-12"/></symbol>
+    <symbol id="i-scholar" viewBox="0 0 24 24"><path d="M12 3 2 8.5 12 14l10-5.5L12 3Z"/><path d="M6 10.8V16c0 1.8 2.7 3.2 6 3.2s6-1.4 6-3.2v-5.2"/><path d="M22 8.5V15"/></symbol>
+    <symbol id="i-orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M8.3 10.3v5.7"/><circle cx="8.3" cy="7.5" r=".9" fill="currentColor" stroke="none"/><path d="M11.3 10.3h2a2.85 2.85 0 0 1 0 5.7h-2Z"/></symbol>
+  </svg>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="39" height="39"><span>GaoLab<span>-BioAI</span></span></a>
+      <nav id="nav" aria-label="Main">
+        <a href="#about"><span class="t-zh">首页</span><span class="t-en">Home</span></a>
+        <a href="#research"><span class="t-zh">研究方向</span><span class="t-en">Research</span></a>
+        <a href="#publications"><span class="t-zh">代表论著</span><span class="t-en">Publications</span></a>
+        <a href="#software"><span class="t-zh">开源工具</span><span class="t-en">Software</span></a>
+
+        <a href="#join"><span class="t-zh">加入我们</span><span class="t-en">Join Us</span></a>
+      </nav>
+      <div class="utilities">
+        <a class="github" href="https://github.com/GaoLab-BioAI" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" class="icon"><use href="#i-github"/></svg></a>
+        <button type="button" id="langToggle" aria-label="Switch to English"><svg aria-hidden="true" class="icon"><use href="#i-globe"/></svg><span class="t-zh">EN</span><span class="t-en">中文</span></button>
+        <button type="button" id="menu" aria-label="菜单" aria-controls="nav" aria-expanded="false"><svg aria-hidden="true" class="icon"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    <section id="about">
+      <div class="container hero">
+        <div class="intro">
+          <div class="identity">
+            <img class="portrait" src="assets/jian-gao-portrait.webp" width="864" height="1152" alt="高健 Jian Gao" fetchpriority="high">
+            <div class="identity-text">
+              <h1><span class="t-zh">高健 <small>Jian Gao, Ph.D.</small></span><span class="t-en">Jian Gao, Ph.D. <small>高健</small></span></h1>
+              <p class="role"><span class="t-zh">副研究员<span class="sep"> · </span><span class="position">计算生物学与智能病理方向负责人</span></span><span class="t-en">Associate Investigator<br>Computational Biology &amp; AI Pathology Lead</span></p>
+              <p class="affiliation"><span class="t-zh">重庆医科大学附属第一医院<span class="aff-sep"> · </span><span class="aff-sub">免疫衰老与再生中心</span></span><span class="t-en">Center for Immune Ageing and Rejuvenation<br>The First Affiliated Hospital of Chongqing Medical University</span></p>
+            </div>
+            <dl class="profile-facts" aria-label="个人简介">
+              <div>
+                <dt><span class="t-zh">学历</span><span class="t-en">Edu</span></dt>
+                <dd><span class="t-zh">同济大学 本科 · 博士</span><span class="t-en">B.S. &amp; Ph.D., Tongji University</span></dd>
+              </div>
+              <div>
+                <dt><span class="t-zh">经历</span><span class="t-en">Prev</span></dt>
+                <dd><span class="t-zh">复旦大学附属肿瘤医院 · 上海国际人类表型组研究院<span class="fact-sub">博士后 / 青年研究员 / 助理研究员</span></span><span class="t-en">Fudan Univ. Shanghai Cancer Center &amp; IHPI (Shanghai)<span class="fact-sub">Postdoc · Young Investigator · Research Asst. Prof.</span></span></dd>
+              </div>
+              <div>
+                <dt><span class="t-zh">兼职</span><span class="t-en">Board</span></dt>
+                <dd><span class="t-zh"><em>Phenomics</em> 青年编委</span><span class="t-en">Young Editorial Board, <em>Phenomics</em></span></dd>
+              </div>
+            </dl>
+          </div>
+          <p class="bio"><span class="t-zh">我们结合<strong>计算病理</strong>、<strong>空间多组学</strong>与<strong>人工智能</strong>，研究肿瘤细胞与免疫细胞的空间关系，以及它们如何影响肿瘤进展和免疫治疗应答。</span><span class="t-en">We combine <strong>computational pathology</strong>, <strong>spatial multi-omics</strong> and <strong>AI</strong> to study how cells interact in tumors and how these interactions shape cancer progression and response to immunotherapy.</span></p>
+          <div class="actions">
+            <a href="#research" class="button primary"><span class="t-zh">研究方向</span><span class="t-en">Our research</span><svg aria-hidden="true" class="icon"><use href="#i-down"/></svg></a>
+            <a href="https://scholar.google.com/citations?user=KFjg3jIAAAAJ&hl=en" target="_blank" rel="noopener" class="button academic"><svg aria-hidden="true" class="icon"><use href="#i-scholar"/></svg>Google Scholar</a>
+            <a href="https://orcid.org/0000-0002-0446-7471" target="_blank" rel="noopener" class="button academic"><svg aria-hidden="true" class="icon"><use href="#i-orcid"/></svg>ORCID</a>
+          </div>
+          <div class="hero-contact">
+            <a class="mail" href="mailto:jian_gao@hospital.cqmu.edu.cn"><svg aria-hidden="true" class="icon"><use href="#i-mail"/></svg>jian_gao@hospital.cqmu.edu.cn</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <video id="showcase" autoplay muted playsinline loop preload="auto" disablepictureinpicture
+                 width="1080" height="720" src="assets/showcase.mp4" poster="assets/showcase-start.webp"
+                 aria-label="组织分层、全队列三维 UMAP 与实验室概念模型"></video>
+        </div>
+      </div>
+    </section>
+
+    <section id="research" class="container gallery" aria-labelledby="galleryTitle">
+      <div class="section-header" id="galleryTitle"><h2 class="section-title"><span class="t-zh">在研方向</span><span class="t-en">Ongoing Research</span><span class="subhead t-zh">Ongoing Research</span></h2>
+        <a href="#join"><span class="t-zh">加入我们</span><span class="t-en">Join us</span><svg aria-hidden="true" class="icon"><use href="#i-right"/></svg></a>
+      </div>
+      <div class="exhibits">
+        <article class="exhibit virtual" id="project-virtual">
+          <div class="simulation" data-model="virtual" aria-hidden="true">
+            <img src="assets/virtual.webp" width="1000" height="800" alt="">
+          </div>
+          <h3><span class="t-zh">H&amp;E → 虚拟 ST / SP</span><span class="t-en">H&amp;E → Virtual ST / SP</span></h3>
+          <p><span class="t-zh">用常规病理切片预测空间转录组和空间蛋白组。</span><span class="t-en">Predict spatial RNA and protein patterns from routine histology slides.</span></p>
+        </article>
+        <article class="exhibit knowledge" id="project-knowledge">
+          <div class="simulation" data-model="knowledge" aria-hidden="true">
+            <img src="assets/knowledge.webp" width="1000" height="800" alt="">
+          </div>
+          <h3><span class="t-zh">AI 构建生物数据库</span><span class="t-en">AI for Biodatabases</span></h3>
+          <p><span class="t-zh">从论文中提取实验结果，让每条数据库记录都能追溯到原始证据。</span><span class="t-en">Extract findings from papers and link each database entry to its original evidence.</span></p>
+        </article>
+        <article class="exhibit immune" id="project-immune">
+          <div class="simulation" data-model="immune" aria-hidden="true">
+            <img src="assets/immune.webp" width="1000" height="800" alt="">
+          </div>
+          <h3><span class="t-zh">虚拟免疫细胞</span><span class="t-en">Virtual Immune Cells</span></h3>
+          <p><span class="t-zh">用单细胞数据模拟不同刺激下免疫细胞的基因表达和功能变化。</span><span class="t-en">Model changes in gene expression and immune cell function in response to different stimuli.</span></p>
+        </article>
+      </div>
+    </section>
+    <section id="findings" class="section">
+      <div class="container">
+        <div class="section-header"><h2 class="section-title"><span class="t-zh">代表性研究</span><span class="t-en">Research Highlights</span><span class="subhead t-zh">Research Highlights</span></h2></div>
+        <div class="topics">
+          <article class="topic">
+            <h3><span class="t-zh">空间肿瘤生态与计算病理</span><span class="t-en">Spatial tumor ecology and AI pathology</span></h3>
+            <div><h4><span class="t-zh">哪些细胞在肿瘤中聚集？</span><span class="t-en">Which cells cluster together in tumors?</span></h4><p><span class="t-zh">我们开发了 <strong>ColonyMAP</strong>，在小细胞肺癌中识别出与免疫治疗应答相关的 MT² 免疫生态位。<strong>CellNura</strong> 结合细胞核形态、染色质分布和相邻细胞的信息，从病理切片中识别细胞类型。</span><span class="t-en">With <strong>ColonyMAP</strong>, we identified the MT² immune niche associated with immunotherapy outcomes in small cell lung cancer. <strong>CellNura</strong> combines nuclear shape, chromatin distribution and local neighborhoods to classify cells in tissue sections.</span></p>
+              <div class="refs">
+                <a href="https://doi.org/10.1016/j.ccell.2025.01.012" target="_blank" rel="noopener"><span class="work">ColonyMAP<span class="venue">（Cancer Cell·2025）</span></span><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+                <a href="https://github.com/GaoLab-BioAI/ColonyMAP-SCLC" target="_blank" rel="noopener"><span class="work">ColonyMAP Code<span class="venue">（GitHub）</span></span><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+                <a href="https://github.com/GaoLab-BioAI/CellNura" target="_blank" rel="noopener"><span class="work">CellNura<span class="venue">（Machine Learning with Applications·2026）</span></span><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="topic">
+            <h3><span class="t-zh">代谢通讯与系统药理学</span><span class="t-en">Metabolic communication and systems pharmacology</span></h3>
+            <div><h4><span class="t-zh">代谢物如何改变细胞行为？</span><span class="t-en">How do metabolites change cell behavior?</span></h4><p><span class="t-zh"><strong>MACC</strong> 将疾病、代谢物、细胞与表型连接起来，收录 296 种疾病中的 4,206 条实验互作证据。我们还开发了天然化合物体内代谢预测工具 <strong>MetNC</strong>，并参与构建草药靶点平台 <strong>HIT 2.0</strong>。</span><span class="t-en"><strong>MACC</strong> links diseases, metabolites, cells and phenotypes through 4,206 experimentally supported interactions across 296 diseases. We also developed <strong>MetNC</strong> to predict natural compound metabolism and contributed to <strong>HIT 2.0</strong>.</span></p>
+              <div class="refs">
+                <a href="https://doi.org/10.1093/nar/gkad914" target="_blank" rel="noopener"><span class="work">MACC<span class="venue">（Nucleic Acids Research·2024）</span></span><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+                <a href="https://doi.org/10.3389/fchem.2022.881975" target="_blank" rel="noopener"><span class="work">MetNC<span class="venue">（Frontiers in Chemistry·2022）</span></span><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+                <a href="https://doi.org/10.1093/nar/gkab1011" target="_blank" rel="noopener"><span class="work">HIT 2.0<span class="venue">（Nucleic Acids Research·2022）</span></span><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="topic">
+            <h3><span class="t-zh">临床多组学与免疫演进</span><span class="t-en">Clinical multi-omics and immune evolution</span></h3>
+            <div><h4><span class="t-zh">肿瘤的免疫环境如何演变？</span><span class="t-en">How does tumor immunity evolve?</span></h4><p><span class="t-zh">我们在 203 例食管鳞癌患者中识别出三种预后亚型，研究 S100A8 和 S100A9 的标志物价值。在早期肺腺癌中，我们比较同一患者的不同病灶，研究肥大细胞如何招募细胞毒性 T 细胞并激活 MAIT 细胞。</span><span class="t-en">We identified three prognostic subtypes in 203 patients with esophageal squamous cell carcinoma and studied S100A8 and S100A9 as biomarkers. In early lung adenocarcinoma, we compare lesions within patients and study how mast cells recruit cytotoxic T cells and activate MAIT cells.</span></p>
+              <div class="refs">
+                <a href="https://doi.org/10.3389/fimmu.2022.921761" target="_blank" rel="noopener"><span class="work">TP-Index<span class="venue">（Frontiers in Immunology·2022）</span></span><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+                <a href="https://doi.org/10.1038/s41392-025-02306-8" target="_blank" rel="noopener"><span class="work"><span class="t-zh">食管鳞癌分型</span><span class="t-en">ESCC subtyping</span><span class="venue">（Signal Transduction and Targeted Therapy·2025）</span></span><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+                <a href="https://doi.org/10.1038/s41467-025-61324-w" target="_blank" rel="noopener"><span class="work"><span class="t-zh">肥大细胞与 MAIT 细胞</span><span class="t-en">Mast cells and MAIT cells</span><span class="venue">（Nature Communications·2025）</span></span><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="publications" class="container section">
+      <div class="section-header"><h2 class="section-title"><span class="t-zh">代表论著</span><span class="t-en">Selected Publications</span><span class="subhead t-zh">Selected Publications</span></h2>
+        <span class="byline"><span class="t-zh"># 共同第一作者　* 通讯作者</span><span class="t-en"># Co-first author　* Corresponding author</span></span>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Filter publications">
+        <button class="filter-btn" data-filter="all" aria-pressed="true"><span class="t-zh">全部</span><span class="t-en">All</span><span>13</span></button>
+        <button class="filter-btn" data-filter="method" aria-pressed="false"><span class="t-zh">计算方法与数据库</span><span class="t-en">Methods &amp; databases</span><span>8</span></button>
+        <button class="filter-btn" data-filter="clinical" aria-pressed="false"><span class="t-zh">临床多组学与免疫</span><span class="t-en">Clinical &amp; immunology</span><span>6</span></button>
+      </div>
+      <div class="pub-list">
+        <article class="pub-item" data-cats="all clinical">
+          <div class="pub-source"><span>Signal Transduction and Targeted Therapy</span> 2025</div>
+          <details>
+            <summary><span>Comprehensive genomic and transcriptomic analyses reveal prognostic stratification for esophageal squamous cell carcinoma</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p><strong>Gao J#</strong>, Wang Q#, Fu F#, Zhao Y#, Yang T#, Li X, Sun Y, Hu H, Ma L, Miao L, Luo X, Ye T, Zhang Y, Zhang Y, Huang Z, Li H, Shao L, Xu M, Zhao K, Zhang S, Zhang M, Wang J, Dai C, Shang X, An T, Zhang Y, Xiang J, Cao Z*, Li B*, Chen H*.</p>
+            <p>Signal Transduction and Targeted Therapy, 2025, 10(1): 223.　<span class="t-zh">共同第一作者（排一）</span><span class="t-en">Co-First Author (1st)</span></p>
+            <a href="https://doi.org/10.1038/s41392-025-02306-8" target="_blank" rel="noopener">DOI: 10.1038/s41392-025-02306-8<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://doi.org/10.1038/s41392-025-02306-8" target="_blank" rel="noopener" aria-label="DOI: 10.1038/s41392-025-02306-8"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="pub-item" data-cats="all method clinical">
+          <div class="pub-source"><span>Cancer Cell</span> 2025</div>
+          <details>
+            <summary><span>Integrative spatial analysis reveals tumor heterogeneity and immune colony niche related to clinical outcomes in small cell lung cancer</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p>Chen H#*, Deng C#*, <strong>Gao J#</strong>, Wang J#, Fu F#, Wang Y#, Wang Q, Zhang M, Zhang S, Fan F, Liu K, Yang B, He Q, Zheng Q, Shen X, Wang J, Hu T, Zhu C, Yang F, He Y, Hu H, Wang J*, Li Y*, Zhang Y*, Cao Z*.</p>
+            <p>Cancer Cell, 2025, 43(3): 519–536.e5.　<span class="t-zh">共同第一作者</span><span class="t-en">Co-First Author</span></p>
+            <a href="https://doi.org/10.1016/j.ccell.2025.01.012" target="_blank" rel="noopener">DOI: 10.1016/j.ccell.2025.01.012<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+            <a href="https://github.com/GaoLab-BioAI/ColonyMAP-SCLC" target="_blank" rel="noopener">Code: GaoLab-BioAI/ColonyMAP-SCLC<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://doi.org/10.1016/j.ccell.2025.01.012" target="_blank" rel="noopener" aria-label="DOI: 10.1016/j.ccell.2025.01.012"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="pub-item" data-cats="all method">
+          <div class="pub-source"><span>Nucleic Acids Research</span> 2024</div>
+          <details>
+            <summary><span>MACC: a visual interactive knowledgebase of metabolite-associated cell communications</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p><strong>Gao J#</strong>, Mo S#, Wang J, Zhang M, Shi Y, Zhu C, Shang Y, Tang X, Zhang S, Wu X, Xu X, Wang Y, Li Z, Zheng G, Chen Z, Wang Q, Tang K*, Cao Z*.</p>
+            <p>Nucleic Acids Research, 2024, 52(D1): D633–D639.　<span class="t-zh">共同第一作者（排一）</span><span class="t-en">Co-First Author (1st)</span></p>
+            <a href="https://doi.org/10.1093/nar/gkad914" target="_blank" rel="noopener">DOI: 10.1093/nar/gkad914<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://doi.org/10.1093/nar/gkad914" target="_blank" rel="noopener" aria-label="DOI: 10.1093/nar/gkad914"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="pub-item" data-cats="all clinical">
+          <div class="pub-source"><span>Nature Communications</span> 2024</div>
+          <details>
+            <summary><span>Genomic and immune heterogeneity of multiple synchronous lung adenocarcinoma at different developmental stages</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p>Zhao Y#, <strong>Gao J#</strong>, Wang J#, Fan F#, Cheng C, Qian D, Guo R, Zhang Y, Ye T, Augustine M, Lin Y, Shang J, Li H, Pan Y, Huang Q, Chen H, Han H, Gao Z, Wang Q, Zhang S, Zhang M, Fu F, Yan Y, Patel S, Vendramin R, Yuan H, Zhang Y, Xiang J, Hu H, Sun Y, Li Y, Litchfield K*, Cao Z*, Chen H*.</p>
+            <p>Nature Communications, 2024, 15(1): 7928.　<span class="t-zh">共同第一作者（排二）</span><span class="t-en">Co-First Author (2nd)</span></p>
+            <a href="https://doi.org/10.1038/s41467-024-52139-2" target="_blank" rel="noopener">DOI: 10.1038/s41467-024-52139-2<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://doi.org/10.1038/s41467-024-52139-2" target="_blank" rel="noopener" aria-label="DOI: 10.1038/s41467-024-52139-2"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="pub-item" data-cats="all clinical">
+          <div class="pub-source"><span>Cancer Research</span> 2023</div>
+          <details>
+            <summary><span>Elevated mast cell abundance is associated with enrichment of CCR2+ cytotoxic T cells and favorable prognosis in lung adenocarcinoma</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p>Fan F#, <strong>Gao J#</strong>, Zhao Y#, Wang J#, Meng L, Ma J, Li T, Han H, Lai J, Gao Z, Li X, Guo R, Cao Z, Zhang Y*, Zhang X*, Chen H*.</p>
+            <p>Cancer Research, 2023, 83(16): 2690–2703.　<span class="t-zh">共同第一作者（排二）</span><span class="t-en">Co-First Author (2nd)</span></p>
+            <a href="https://doi.org/10.1158/0008-5472.CAN-22-3140" target="_blank" rel="noopener">DOI: 10.1158/0008-5472.CAN-22-3140<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://doi.org/10.1158/0008-5472.CAN-22-3140" target="_blank" rel="noopener" aria-label="DOI: 10.1158/0008-5472.CAN-22-3140"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="pub-item" data-cats="all clinical">
+          <div class="pub-source"><span>Nature Communications</span> 2025</div>
+          <details>
+            <summary><span>Mast cells boost anti-tumor potency of MAIT cells via inflammasome-dependent secretion of IL-18</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p>Fan F#, Wang J#, Ma J#, Zhang S#, <strong>Gao J#</strong>, Gao Z*, Zhang X*, Chen H*.</p>
+            <p>Nature Communications, 2025, 16(1): 6074.　<span class="t-zh">共同第一作者</span><span class="t-en">Co-First Author</span></p>
+            <a href="https://doi.org/10.1038/s41467-025-61324-w" target="_blank" rel="noopener">DOI: 10.1038/s41467-025-61324-w<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://doi.org/10.1038/s41467-025-61324-w" target="_blank" rel="noopener" aria-label="DOI: 10.1038/s41467-025-61324-w"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="pub-item" data-cats="all method">
+          <div class="pub-source"><span>Machine Learning with Applications</span> 2026 · Accepted</div>
+          <details>
+            <summary><span>CellNura: Nucleus representation-aware deep learning for cell classification in histopathological images</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p>Dai C, Wang Q, Shang X, Wang J, Cao Z*, <strong>Gao J*</strong>.</p>
+            <p>Machine Learning with Applications, 2026 (Accepted).　<span class="t-zh">共同通讯作者（末位）</span><span class="t-en">Senior Corresponding Author</span></p>
+            <a href="https://github.com/GaoLab-BioAI/CellNura" target="_blank" rel="noopener">Code: GaoLab-BioAI/CellNura<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://github.com/GaoLab-BioAI/CellNura" target="_blank" rel="noopener" aria-label="Code: GaoLab-BioAI/CellNura"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="pub-item" data-cats="all clinical">
+          <div class="pub-source"><span>Frontiers in Immunology</span> 2022</div>
+          <details>
+            <summary><span>Increased tumor intrinsic growth potential and decreased immune function orchestrate the progression of lung adenocarcinoma</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p>Zhao Y#, Shang J#, <strong>Gao J#</strong>, Han H, Gao Z, Yan Y, Zheng Q, Ye T, Fu F, Deng C, Ma Z, Zhang Y, Zheng D, Zheng S, Li Y, Cao Z*, Shi L*, Chen H*.</p>
+            <p>Frontiers in Immunology, 2022, 13: 921761.　<span class="t-zh">共同第一作者</span><span class="t-en">Co-First Author</span></p>
+            <a href="https://doi.org/10.3389/fimmu.2022.921761" target="_blank" rel="noopener">DOI: 10.3389/fimmu.2022.921761<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://doi.org/10.3389/fimmu.2022.921761" target="_blank" rel="noopener" aria-label="DOI: 10.3389/fimmu.2022.921761"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="pub-item" data-cats="all method">
+          <div class="pub-source"><span>Frontiers in Chemistry</span> 2022</div>
+          <details>
+            <summary><span>MetNC: Predicting metabolites in vivo for natural compounds</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p>Chen Z, Yan D, Zhang M, Han W, Wang Y, Xu S, Tang K, <strong>Gao J*</strong>, Cao Z*.</p>
+            <p>Frontiers in Chemistry, 2022, 10: 881975.　<span class="t-zh">共同通讯作者</span><span class="t-en">Co-Corresponding Author</span></p>
+            <a href="https://doi.org/10.3389/fchem.2022.881975" target="_blank" rel="noopener">DOI: 10.3389/fchem.2022.881975<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://doi.org/10.3389/fchem.2022.881975" target="_blank" rel="noopener" aria-label="DOI: 10.3389/fchem.2022.881975"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="pub-item" data-cats="all method">
+          <div class="pub-source"><span>Frontiers in Cell and Developmental Biology</span> 2021</div>
+          <details>
+            <summary><span>Probing synergistic targets by natural compounds for hepatocellular carcinoma</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p><strong>Gao J#</strong>, Yin Z#, Wu Z#, Sheng Z, Ma C, Chen R, Zhang X, Tang K, Fei J*, Cao Z*.</p>
+            <p>Frontiers in Cell and Developmental Biology, 2021, 9: 715762.　<span class="t-zh">共同第一作者（排一）</span><span class="t-en">Co-First Author (1st)</span></p>
+            <a href="https://doi.org/10.3389/fcell.2021.715762" target="_blank" rel="noopener">DOI: 10.3389/fcell.2021.715762<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://doi.org/10.3389/fcell.2021.715762" target="_blank" rel="noopener" aria-label="DOI: 10.3389/fcell.2021.715762"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="pub-item" data-cats="all method">
+          <div class="pub-source"><span>Frontiers in Pharmacology</span> 2019</div>
+          <details>
+            <summary><span>In silico study of anti-insomnia mechanism for Suanzaoren prescription</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p><strong>Gao J</strong>, Wang Q, Huang Y, Tang K, Yang X*, Cao Z*.</p>
+            <p>Frontiers in Pharmacology, 2019, 10: 925.　<span class="t-zh">第一作者</span><span class="t-en">First Author</span></p>
+            <a href="https://doi.org/10.3389/fphar.2019.00925" target="_blank" rel="noopener">DOI: 10.3389/fphar.2019.00925<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://doi.org/10.3389/fphar.2019.00925" target="_blank" rel="noopener" aria-label="DOI: 10.3389/fphar.2019.00925"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="pub-item" data-cats="all method">
+          <div class="pub-source"><span>Nucleic Acids Research</span> 2022</div>
+          <details>
+            <summary><span>HIT 2.0: an enhanced platform for herbal ingredients' targets</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p>Yan D#, Zheng G#, Wang C, Chen Z, Mao T, <strong>Gao J</strong>, Yan Y, Chen X, Ji X, Yu J, Mo S, Wen H, Han W, Zhou M, Wang Y, Wang J, Tang K*, Cao Z*.</p>
+            <p>Nucleic Acids Research, 2022, 50(D1): D1238–D1243.　<span class="t-zh">合作作者</span><span class="t-en">Co-Author</span></p>
+            <a href="https://doi.org/10.1093/nar/gkab1011" target="_blank" rel="noopener">DOI: 10.1093/nar/gkab1011<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://doi.org/10.1093/nar/gkab1011" target="_blank" rel="noopener" aria-label="DOI: 10.1093/nar/gkab1011"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+        <article class="pub-item" data-cats="all method">
+          <div class="pub-source"><span>Medical Image Analysis</span> 2024</div>
+          <details>
+            <summary><span>Hunting imaging biomarkers in pulmonary fibrosis: Benchmarks of the AIIB23 challenge</span><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></summary>
+            <p>Nan Y, Xing X, Wang S, Tang Z, Felder FN, Zhang S, Ledda RE, Ding X, Yu R, Liu W, Shi F, Sun T, Cao Z, Zhang M, Gu Y, Zhang H, <strong>Gao J</strong>, et al., Yang G.</p>
+            <p>Medical Image Analysis, 2024, 97: 103253.　<span class="t-zh">合作作者</span><span class="t-en">Co-Author</span></p>
+            <a href="https://doi.org/10.1016/j.media.2024.103253" target="_blank" rel="noopener">DOI: 10.1016/j.media.2024.103253<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+          </details>
+          <a class="paper-link" href="https://doi.org/10.1016/j.media.2024.103253" target="_blank" rel="noopener" aria-label="DOI: 10.1016/j.media.2024.103253"><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </article>
+      </div>
+      <button type="button" class="button more"><span class="t-zh">展开全部论著</span><span class="t-en">Show all papers</span><svg aria-hidden="true" class="icon"><use href="#i-down"/></svg></button>
+    </section>
+    <section id="software" class="section">
+      <div class="container">
+        <div class="section-header"><h2 class="section-title"><span class="t-zh">开源工具与数据库</span><span class="t-en">Software &amp; Databases</span><span class="subhead t-zh">Software &amp; Databases</span></h2>
+          <a href="https://github.com/GaoLab-BioAI" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon"><use href="#i-github"/></svg> GaoLab-BioAI <svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="software-grid">
+          <article class="tool-card">
+            <h3><span class="work">CellNura<span class="venue">（Machine Learning with Applications·2026）</span></span></h3>
+            <p class="tool-desc"><span class="t-zh">结合细胞核形态、染色质分布和局部细胞邻域，对组织病理图像中的细胞进行分类。</span><span class="t-en">Classify cells in histology images using nuclear morphology, chromatin distribution and local cell neighborhoods.</span></p>
+            <div class="tool-links"><a href="https://github.com/GaoLab-BioAI/CellNura" target="_blank" rel="noopener">GitHub<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a></div>
+          </article>
+          <article class="tool-card">
+            <h3><span class="work">ColonyMAP<span class="venue">（Cancer Cell·2025）</span></span></h3>
+            <p class="tool-desc"><span class="t-zh">整合空间转录组和多重免疫荧光数据，识别肿瘤中的免疫生态位。</span><span class="t-en">Identify immune niches in tumors from spatial transcriptomics and multiplex immunofluorescence data.</span></p>
+            <div class="tool-links"><a href="https://doi.org/10.1016/j.ccell.2025.01.012" target="_blank" rel="noopener">DOI<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a><a href="https://github.com/GaoLab-BioAI/ColonyMAP-SCLC" target="_blank" rel="noopener">GitHub<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a></div>
+          </article>
+          <article class="tool-card">
+            <h3><span class="work">MACC<span class="venue">（Nucleic Acids Research·2024）</span></span></h3>
+            <p class="tool-desc"><span class="t-zh">检索代谢物介导的细胞通讯，涵盖 296 种疾病和 4,206 条互作记录。</span><span class="t-en">Explore metabolite-mediated cell communication across 296 diseases and 4,206 curated interactions.</span></p>
+            <div class="tool-links"><a href="http://macc.badd-cao.net" target="_blank" rel="noopener"><span class="t-zh">数据库</span><span class="t-en">Database</span><svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a><a href="https://doi.org/10.1093/nar/gkad914" target="_blank" rel="noopener">DOI<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a></div>
+          </article>
+          <article class="tool-card">
+            <h3><span class="work">MetNC<span class="venue">（Frontiers in Chemistry·2022）</span></span></h3>
+            <p class="tool-desc"><span class="t-zh">预测天然化合物在体内可能产生的代谢物。</span><span class="t-en">Predict metabolites of natural compounds in vivo.</span></p>
+            <div class="tool-links"><a href="https://doi.org/10.3389/fchem.2022.881975" target="_blank" rel="noopener">DOI<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a></div>
+          </article>
+          <article class="tool-card">
+            <h3><span class="work">TP-Index<span class="venue">（Frontiers in Immunology·2022）</span></span></h3>
+            <p class="tool-desc"><span class="t-zh">量化早期肺腺癌中肿瘤增殖潜力与免疫监视之间的平衡。</span><span class="t-en">Quantify the balance between tumor growth potential and immune surveillance in early lung adenocarcinoma.</span></p>
+            <div class="tool-links"><a href="https://doi.org/10.3389/fimmu.2022.921761" target="_blank" rel="noopener">DOI<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a></div>
+          </article>
+          <article class="tool-card">
+            <h3><span class="work">HIT 2.0<span class="venue">（Nucleic Acids Research·2022）</span></span></h3>
+            <p class="tool-desc"><span class="t-zh">我们参与构建的草药成分及其靶点查询平台。</span><span class="t-en">A collaborative platform for identifying herbal ingredients and their targets.</span></p>
+            <div class="tool-links"><a href="https://doi.org/10.1093/nar/gkab1011" target="_blank" rel="noopener">DOI<svg aria-hidden="true" class="icon"><use href="#i-out"/></svg></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="join" class="section">
+      <div class="container join-grid">
+        <div>
+          <h2 class="section-title"><span class="t-zh">加入我们</span><span class="t-en">Join Us</span><span class="subhead t-zh">Join Us</span></h2>
+          <p><span class="t-zh">我们在重庆医科大学附属第一医院招募博士后、科研助理和联合培养研究生。欢迎参与以下在研课题。</span><span class="t-en">Join our team at the First Affiliated Hospital of Chongqing Medical University. Explore our ongoing projects below.</span></p>
+          <div class="join-projects">
+            <button type="button" data-scene="virtual" aria-haspopup="dialog">
+              <span class="t-zh">H&amp;E → 虚拟空间转录组与蛋白组</span><span class="t-en">H&amp;E → Virtual ST / SP</span>
+              <svg aria-hidden="true" class="icon"><use href="#i-out"/></svg>
+            </button>
+            <button type="button" data-scene="knowledge" aria-haspopup="dialog">
+              <span class="t-zh">AI 构建生物数据库</span><span class="t-en">AI for biodatabases</span>
+              <svg aria-hidden="true" class="icon"><use href="#i-out"/></svg>
+            </button>
+            <button type="button" data-scene="immune" aria-haspopup="dialog">
+              <span class="t-zh">虚拟免疫细胞</span><span class="t-en">Virtual immune cells</span>
+              <svg aria-hidden="true" class="icon"><use href="#i-out"/></svg>
+            </button>
+          </div>
+          <div class="mentoring">
+            <p><span class="t-zh">团队负责人直接参与算法设计和论文指导，支持博士后申请博新计划、国家自然科学基金青年项目和出站后担任独立教职。</span><span class="t-en">The team leader works directly with researchers on algorithm design and manuscript preparation, and supports postdoctoral fellows in applying for the China National Postdoctoral Program for Innovative Talents and the NSFC Young Scientists Fund, as well as pursuing independent faculty positions after their fellowships.</span></p>
+          </div>
+        </div>
+        <div id="positions" class="positions">
+          <h3><span class="t-zh">博士后</span><span class="t-en">Postdoctoral fellows</span><small><span class="t-zh">1–2 名</span><span class="t-en">1–2 openings</span></small></h3>
+          <p><span class="t-zh">计算病理、空间多组学、深度学习或生物信息学背景。享受医院博后薪酬与科研绩效。</span><span class="t-en">Experience in computational pathology, spatial multi-omics, deep learning or bioinformatics. Hospital salary plus research incentives.</span></p>
+          <h3><span class="t-zh">科研助理及联合培养硕博生</span><span class="t-en">Research assistants and visiting graduate students</span></h3>
+          <p><span class="t-zh">计算机、人工智能、生物信息学或统计学背景，熟悉 Python、PyTorch 或 R。</span><span class="t-en">Training in computer science, AI, bioinformatics or statistics, with experience in Python, PyTorch or R.</span></p>
+          <div class="apply">
+            <h3><span class="t-zh">申请方式</span><span class="t-en">How to apply</span><small><span class="t-zh">常年开放</span><span class="t-en">Rolling applications</span></small></h3>
+            <p><span class="t-zh">请将简历发送至下方邮箱（亦可抄送 <code>gaojian8977@gmail.com</code>），主题请写「应聘岗位-姓名-研究方向」。欢迎附上 GitHub 主页、代表性代码、技术博客或一项你最满意的计算作品。</span><span class="t-en">Please email your CV to the address below (cc <code>gaojian8977@gmail.com</code> optional) with the subject “Position - Name - Research focus”. A GitHub profile, code sample, technical blog or project you are proud of is welcome.</span></p>
+            <div class="contact-row"><a href="mailto:jian_gao@hospital.cqmu.edu.cn?cc=gaojian8977@gmail.com&subject=【应聘岗位-姓名-研究方向】" id="applyLink"><svg aria-hidden="true" class="icon"><use href="#i-mail"/></svg> jian_gao@hospital.cqmu.edu.cn</a>
+            <button id="copy" aria-label="复制邮箱"><svg aria-hidden="true" class="icon"><use href="#i-copy"/></svg></button><span id="copied" role="status"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="39" height="39"><span>GaoLab<span>-BioAI</span></span></a>
+      <div><span class="t-zh">重庆医科大学附属第一医院 · 免疫衰老与再生中心</span><span class="t-en">Center for Immune Ageing and Rejuvenation, CQMU First Affiliated Hospital</span><br>
+        <span class="t-zh">重庆市渝中区医学院路 1 号</span><span class="t-en">1 Yixueyuan Road, Yuzhong District, Chongqing, China</span></div>
+      <a href="#top"><span class="t-zh">返回顶部</span><span class="t-en">Back to top</span><svg aria-hidden="true" class="icon"><use href="#i-down"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog id="viewer" aria-labelledby="sceneTitle">
+    <div class="scene-layout">
+      <div class="stage">
+        <img id="fallback" alt="">
+        <div id="canvasMount" tabindex="0" role="group" aria-label="3D"></div>
+        <div id="status" role="status" aria-live="polite"></div>
+        <div class="toolbar">
+          <button data-tool="zoomIn" aria-label="放大"><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg></button>
+          <button data-tool="zoomOut" aria-label="缩小"><svg aria-hidden="true" class="icon"><use href="#i-minus"/></svg></button>
+          <button data-tool="reset" aria-label="复位"><svg aria-hidden="true" class="icon"><use href="#i-reset"/></svg></button>
+          <button data-tool="play" aria-label="自动旋转"><svg aria-hidden="true" class="icon"><use href="#i-play"/></svg></button>
+        </div>
+      </div>
+      <div class="scene-panel">
+        <h2 id="sceneTitle"></h2>
+        <div id="sceneInfo"></div>
+      </div>
+      <button type="button" class="close" aria-label="关闭" autofocus><svg aria-hidden="true" class="icon"><use href="#i-close"/></svg></button>
+    </div>
+  </dialog>
+  <script src="main.js"></script>
+  <script type="module" src="scenes/exhibits.js"></script>
+</body>
+</html>
